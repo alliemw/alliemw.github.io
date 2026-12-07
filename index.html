@@ -3,7 +3,7 @@
 
     .pad{
         padding-top:40px;
-        padding-bottom:20px;
+        padding-bottom:10px;
     }
 
     a{
@@ -11,13 +11,14 @@
     }
 
     .heading {
-        width:440px;
+        width:600px;
+        max-width: 80%;
         margin:auto;
         background-color: #D2A7B0;
         text-wrap-style: auto;
         font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
         padding-left: 40px;
-        padding-right: 40px;
+        padding-right: 80px;
         padding-top: 10px;
         padding-bottom: 10px;
         font-size:x-large;
@@ -25,16 +26,49 @@
     }
 
     .para {
-        width:420px;
+        width:600px;
+        max-width: 80%;
         margin:auto;
         background-color:#F6E8EA;
         text-wrap-style: auto;
         font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
         padding-left: 60px;
-        padding-right: 40px;
+        padding-right: 60px;
         padding-top: 10px;
         padding-bottom: 10px;
         color:#C6919C;
+    }
+
+    .projectbox{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        width: 600px;
+        max-width: 100%;
+    }
+
+    .projecttext{
+        flex: 1 1 150px;
+    }
+
+    .projecttext h2 {
+        margin:auto;
+    }
+    .projecttext p {
+        margin:auto;
+        padding-top: 10px;
+    }
+
+    .projectimg{
+        margin:auto;
+    }
+    .projectimg img {
+        width: auto;
+        height: 200px;
+        max-width: 100%;
+        object-fit:contain;
     }
 </style>
 
@@ -49,7 +83,7 @@
 
 <div class="pad"></div>
 
-<div style="text-align: center"><img src="weird_cat.png" width="70px"></div>
+<div style="text-align: center"><img src="images/weird_cat.png" width="70px"></div>
 <br>
 <h1 class="heading">Hello! :D</h1>
 <div class="para">
@@ -57,8 +91,10 @@
     <br><br>Currently I am in school, pursuing a B.S. in Mathematics-Computer Science at UC San Diego (grad. June 2027).
     <br><br> To contact me, please send me an email at <a target="_blank" href="mailto:a2atkinson@ucsd.edu">a2atkinson@ucsd.edu</a>.
 </div>
-<h1 class="heading">Current Projects</h1>
+<h1 class="heading">What am I up to?</h1>
+
 <div class="para">
+    
     &#9829 Directing <a target="_blank" href="https://www.tritonhacks.org">TritonHacks</a>, one of San Diego's largest high school level hackathons
     <br>&#9829 Soon to produce a new game for VGDC's <b>Project Flare</b>, a 6-week long game project with a team of 15-20 students. <a target="_blank" href="https://www.vgdc.dev/news/Vgdc-Launches-Project-Forge">Read more about last year's projects here.</a>
     
@@ -68,14 +104,55 @@
     &#9829 Events officer for <a target="_blank" href="https://www.vgdc.dev">Video Game Development Club</a> (VGDC) @ UC San Diego
     <br> &#9829 Board member of <a target="_blank" href="https://www.csforeach.org">CSForeach</a>, providing access to computer science education for K-12 locally
 </div>
-<h1 class="heading">Previous Projects</h1>
+<h1 class="heading">Game Projects</h1>
 <div class="para">
-    &#9829 Produced <a target="_blank" href="https://www.doodlederby.com">Doodle Derby</a>, a multiplayer web-based drawing game. Write custom prompts, draw your prompt fast, and guess other's drawings!
-    <br>&#9829 <a target="_blank" href="https://mkkaa.itch.io/rivers-rafters">River's Rafters</a>: Programmed for this 2 week game jam
-    <br>&#9829 <a target="_blank" href="https://alliemews.itch.io/bath-simulator">Bath Simulator</a>: Solo-dev 24 hour game jam
-    <br>&#9829 <a target="_blank" href="https://alliemews.itch.io/kitty-jam">Kitty Jam</a>: Created art for this 2 week game jam
-    <br>&#9829 <a target="_blank" href="https://alliemews.itch.io/memory">Memory</a>: Solo-dev project based on the card game
+    <div class="projectbox">
+        <div class="projecttext">
+            <h2>Doodle Derby</h2>
+            <p>Created a multiplayer web-based drawing game. Write custom prompts, draw your prompt fast, and guess other's drawings!
+            </p>
+            <p>Produced with a team of 15 over 6 weeks!</p>
+            <p><a target="_blank" href="https://www.doodlederby.com">Play Here!</a> </p>
+        </div>
+        <div class="projectimg">
+            <img src="images/doodlederby.png">
+        </div>
+    </div>
+    <div class="projectbox">
+        <div class="projecttext">
+            <h2>Bath Simulator</h2>
+            <p>Take all the steps to give Timmy a bath, and don't let him escape!</p>
+            <p><a target="_blank" href="https://alliemews.itch.io/bath-simulator">itch.io</a> </p>
+        </div>
+        <div class="projectimg">
+            <img src="images/timmybath.png">
+        </div>
+    </div>
+    <div class="projectbox">
+        <div class="projecttext">
+            <h2>Memory</h2>
+            <p>Match cards in quick rounds for as long as you can survive. Based on the card game!</p>
+            <p><a target="_blank" href="https://alliemews.itch.io/memory">itch.io</a> </p>
+        </div>
+        <div class="projectimg">
+            <img src="images/memory.png">
+        </div>
+    </div>
+
+    <h2>Other, smaller projects</h2>
+    &#9829 <a target="_blank" href="https://mkkaa.itch.io/rivers-rafters">River's Rafters</a>: Test your rafting skills by commanding your crew to dodge obstacles and complete challenges, using only your voice.
+    <br>&#9829 <a target="_blank" href="https://sproutdotmoe.itch.io/timmys-birthday-bash">Timmy's Birthday Bash</a>: Get Timmy ready for his birthday party! Catch him, wash him, and dress him up to impress all his fans!
+    <br>&#9829 <a target="_blank" href="https://alliemews.itch.io/kitty-jam">Kitty Jam</a>: Kitty Jam is a rhythm game created during the 2025 TritonWare game jam.
     <br><br> <b>More projects available on my <a target="_blank" href=https://alliemews.itch.io>itch.io</a>.</b>
+</div>
+<h1 class="heading">A little more about me</h1>
+<div class="para">
+    <p>I'm just a girl with a passion for making cool stuff! </p>
+    <p>While my degree is in computer science, I have a background in art, and a strong interest in game design and production. Every step of the game-making process calls to me a little bit, and so I do a little bit of everything in my projects.</p>
+    <p>Outside of videogames, I like collecting physical media and trinkets (notoriously, beanie babies). I also like to paint, host get-togethers, and hang out with my cat Timmy.</p>
+    <p>Thanks for visiting my page!</p>
+    <img src="images/alien_cat.png" height="100px"><img src="images/weird_cat.png" height="110px">
+    <p>&#9829 Allie</p>
 </div>
 
 <div class="pad"></div>
